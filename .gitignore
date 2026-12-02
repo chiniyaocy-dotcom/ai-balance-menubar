@@ -1,0 +1,4 @@
+build/
+Dist/*.dmg
+Dist/*.zip
+.DS_Store
