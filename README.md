@@ -1,5 +1,9 @@
 # AI 余额（macOS 菜单栏）
 
+**下载**：[AI-Balance-1.3.dmg](https://github.com/chiniyaocy-dotcom/ai-balance-menubar/releases/download/v1.3/AI-Balance-1.3.dmg) · [zip](https://github.com/chiniyaocy-dotcom/ai-balance-menubar/releases/download/v1.3/AI-Balance-1.3.zip) · [全部发布版本](https://github.com/chiniyaocy-dotcom/ai-balance-menubar/releases)
+
+在一处看 7 家国内大模型平台余额，供应商可增删改。安装包内不含任何密钥。
+
 实时汇总各家大模型平台余额，常驻菜单栏。v1.3 起覆盖中国大陆 7 家主流厂商，供应商可增删改。
 
 ## 目录
